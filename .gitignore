@@ -1,0 +1,13 @@
+﻿# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Secrets — critical, never commit
+.env
+
+# AI / planning files (project-context docs)
+CLAUDE.md
+BUILD_PLAN.md
+.claude/

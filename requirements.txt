@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sentence-transformers
+psycopg[binary]
+httpx
+pydantic
+pydantic-settings
+python-dotenv
+matplotlib
+locust

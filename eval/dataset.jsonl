@@ -1,0 +1,40 @@
+{"prompt_a": "What is the capital of France?", "prompt_b": "What's France's capital city?", "label": 1}
+{"prompt_a": "Who wrote Romeo and Juliet?", "prompt_b": "Who is the author of Romeo and Juliet?", "label": 1}
+{"prompt_a": "What is 2 + 2?", "prompt_b": "How much is 2 plus 2?", "label": 1}
+{"prompt_a": "What are the planets in our solar system?", "prompt_b": "List the planets of the solar system", "label": 1}
+{"prompt_a": "How do I reverse a string in Python?", "prompt_b": "What's the Python way to reverse a string?", "label": 1}
+{"prompt_a": "What is the speed of light?", "prompt_b": "How fast does light travel?", "label": 1}
+{"prompt_a": "Who was the first president of the United States?", "prompt_b": "Name the first US president", "label": 1}
+{"prompt_a": "What is the boiling point of water?", "prompt_b": "At what temperature does water boil?", "label": 1}
+{"prompt_a": "What is the Pythagorean theorem?", "prompt_b": "Explain the Pythagorean theorem", "label": 1}
+{"prompt_a": "How do I sort a list in Python?", "prompt_b": "What's the Python method to sort a list?", "label": 1}
+{"prompt_a": "What causes rain?", "prompt_b": "Why does it rain?", "label": 1}
+{"prompt_a": "What is photosynthesis?", "prompt_b": "Explain the process of photosynthesis", "label": 1}
+{"prompt_a": "Who painted the Mona Lisa?", "prompt_b": "Which artist created the Mona Lisa?", "label": 1}
+{"prompt_a": "What is DNA?", "prompt_b": "Explain what DNA is", "label": 1}
+{"prompt_a": "How does a neural network work?", "prompt_b": "What is a neural network and how does it function?", "label": 1}
+{"prompt_a": "What is the largest planet in the solar system?", "prompt_b": "Which planet is the biggest in our solar system?", "label": 1}
+{"prompt_a": "How do I open a file in Python?", "prompt_b": "What is the Python syntax to read a file?", "label": 1}
+{"prompt_a": "What year did World War II end?", "prompt_b": "When did the Second World War finish?", "label": 1}
+{"prompt_a": "What is the chemical formula for water?", "prompt_b": "What molecules make up water?", "label": 1}
+{"prompt_a": "How do you say hello in Spanish?", "prompt_b": "What is hello in Spanish?", "label": 1}
+{"prompt_a": "What is machine learning?", "prompt_b": "Can you define machine learning?", "label": 1}
+{"prompt_a": "What is the tallest mountain in the world?", "prompt_b": "Which mountain has the highest peak on Earth?", "label": 1}
+{"prompt_a": "What is the capital of France?", "prompt_b": "What is the capital of Germany?", "label": 0}
+{"prompt_a": "Who wrote Romeo and Juliet?", "prompt_b": "Who wrote Hamlet?", "label": 0}
+{"prompt_a": "What is 2 + 2?", "prompt_b": "What is 3 + 3?", "label": 0}
+{"prompt_a": "What are the planets in our solar system?", "prompt_b": "What are the moons of Jupiter?", "label": 0}
+{"prompt_a": "How do I reverse a string in Python?", "prompt_b": "How do I reverse a list in Python?", "label": 0}
+{"prompt_a": "What is the speed of light?", "prompt_b": "What is the speed of sound?", "label": 0}
+{"prompt_a": "What is the boiling point of water?", "prompt_b": "What is the freezing point of water?", "label": 0}
+{"prompt_a": "What is the Pythagorean theorem?", "prompt_b": "What is the quadratic formula?", "label": 0}
+{"prompt_a": "What is photosynthesis?", "prompt_b": "What is cellular respiration?", "label": 0}
+{"prompt_a": "Who painted the Mona Lisa?", "prompt_b": "Who painted the Sistine Chapel ceiling?", "label": 0}
+{"prompt_a": "What is DNA?", "prompt_b": "What is RNA?", "label": 0}
+{"prompt_a": "How does a neural network work?", "prompt_b": "How does a decision tree work?", "label": 0}
+{"prompt_a": "What is machine learning?", "prompt_b": "What is deep learning?", "label": 0}
+{"prompt_a": "What is the capital of France?", "prompt_b": "What is France famous for?", "label": 0}
+{"prompt_a": "How do I sort a list in Python?", "prompt_b": "How do I filter a list in Python?", "label": 0}
+{"prompt_a": "What year did World War II end?", "prompt_b": "What year did World War I end?", "label": 0}
+{"prompt_a": "What is the chemical formula for water?", "prompt_b": "What is the chemical formula for salt?", "label": 0}
+{"prompt_a": "What is the tallest mountain in the world?", "prompt_b": "What is the deepest ocean trench in the world?", "label": 0}
